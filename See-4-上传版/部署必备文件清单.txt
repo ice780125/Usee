@@ -1,0 +1,21 @@
+部署前请确认以下文件都在仓库根目录（缺一不可）：
+
+[必需]
+  package.json          ← npm 依赖与 build/start 脚本
+  package-lock.json     ← 锁定依赖版本
+  index.html
+  vite.config.ts
+  tsconfig.json
+  server/index.js
+  src/App.tsx
+  src/main.tsx
+  src/styles.css
+  src/canvasPresets.ts
+  src/vite-env.d.ts
+
+[环境变量在平台配置，不要提交]
+  .env
+
+云平台 Build：npm ci && npm run build
+云平台 Start：npm start
+环境变量：NODE_ENV=production  AIHUBMIX_API_KEY=sk-...

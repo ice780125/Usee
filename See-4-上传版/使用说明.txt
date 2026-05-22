@@ -1,0 +1,17 @@
+See — 精简上传版（含 package.json，可直接部署）
+
+【部署到 Render / Railway】
+1. 上传本文件夹或桌面上的 See-4-上传版.zip
+2. 确认仓库根目录有 package.json（见 部署必备文件清单.txt）
+3. Build：npm ci && npm run build
+4. Start：npm start
+5. 环境变量：NODE_ENV=production、AIHUBMIX_API_KEY=sk-...
+
+【本地运行】
+cp .env.example .env   # 或沿用已有 .env
+npm install
+npm run dev
+
+【注意】
+- 上传 GitHub 时不要漏掉 package.json 和 package-lock.json
+- 不要把 .env 推到公开仓库
